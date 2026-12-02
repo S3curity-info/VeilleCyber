@@ -1,0 +1,130 @@
+===========================================================================
+                              VEILLECYBER
+                         LE SIGNAL, SANS LE BRUIT
+===========================================================================
+                     Version 1.0.0 | Windows x64 portable
+
+                 Votre veille cyber, réunie au même endroit
+
+Bienvenue dans VeilleCyber !
+
+Actualités cyber, alertes de sécurité, systèmes et réseaux, nouvelles CVE :
+VeilleCyber rassemble les publications de vos sources dans un tableau de bord
+pour vous aider à vous informer, trier et retrouver les sujets importants.
+
+Sans compte ni télémétrie, votre espace de veille reste dans le dossier de
+l'application. Vous choisissez vos sources, vos thématiques et vos priorités.
+
+---------------------------------------------------------------------------
+  01 / CHOISISSEZ VOTRE MODE D'OUVERTURE
+---------------------------------------------------------------------------
+
+  VeilleCyber.exe       Une fenêtre dédiée à l'application.
+  VeilleCyber-Web.exe   L'interface dans votre navigateur par défaut.
+
+Les deux modes partagent les mêmes articles, sources, favoris et préférences.
+Lancez simplement l'exécutable qui correspond à votre usage.
+
+Gardez les deux EXE et le dossier _internal ensemble, dans un emplacement où
+vous pouvez enregistrer des fichiers. Aucune installation de Python à prévoir.
+
+Au premier lancement, laissez la collecte remplir le tableau de bord.
+Internet est nécessaire pour récupérer les nouveautés et ouvrir les sites
+d'origine. Hors connexion, vos titres et liens déjà collectés restent visibles.
+
+---------------------------------------------------------------------------
+  02 / UNE VEILLE QUI VOUS RESSEMBLE
+---------------------------------------------------------------------------
+
+  > Choisissez vos thématiques
+    CVE, alertes officielles, actualité cyber, recherche technique,
+    systèmes et réseaux, tech et IA.
+
+  > Sélectionnez vos sources
+    Le catalogue contient 56 sources, dont 55 actives par défaut.
+    Ajoutez, modifiez ou désactivez des sources dans les paramètres.
+
+  > Combinez vos choix
+    Sélectionnez plusieurs thématiques et plusieurs sources. Un second clic
+    désélectionne un élément. « Tout afficher » efface uniquement les choix
+    de la liste concernée. « Réinitialiser » retire tous les filtres.
+
+  > Retrouvez l'essentiel
+    Recherchez un sujet ou une CVE, filtrez par période, suivez vos mots-clés
+    et utilisez les favoris pour retrouver une publication plus tard.
+
+Un clic sur une publication permet de consulter son site d'origine.
+La vue « Non lus » vous aide à reprendre votre veille au fil des nouveautés.
+
+La rubrique CVE présente des vulnérabilités récemment publiées à partir de
+RedPacket Security et de la base NVD. L'outil ne scanne pas votre matériel :
+ces informations vous aident à vous documenter et à consulter les fiches.
+
+---------------------------------------------------------------------------
+  03 / ADAPTEZ VOTRE ESPACE
+---------------------------------------------------------------------------
+
+Dans « Paramètres », retrouvez cinq onglets :
+
+  Sources        Rechercher une source par début de nom et gérer les flux.
+  Préférences    Régler le thème, le texte et la cadence de collecte.
+  Technologies   Définir les mots-clés à repérer dans les titres.
+  Données        Sauvegarder, restaurer, transférer et entretenir votre veille.
+  À propos       Découvrir le projet et retrouver les liens du créateur.
+
+Les explications intégrées aux onglets Technologies et Données vous guident
+dans l'utilisation des mots-clés, des sauvegardes et du format OPML.
+
+---------------------------------------------------------------------------
+  04 / GARDEZ VOTRE VEILLE À PORTÉE DE MAIN
+---------------------------------------------------------------------------
+
+  data/       Vos articles, sources, lectures, favoris et préférences.
+  backups/    Vos sauvegardes locales.
+  logs/       Les journaux de fonctionnement.
+
+Avant une mise à jour, arrêtez l'application et faites une sauvegarde complète.
+Conservez ces trois dossiers pour retrouver votre espace personnel.
+
+  Sauvegarde complète   Pour restaurer votre veille et vos préférences.
+  OPML                  Pour transférer uniquement la liste de vos flux.
+  Copie à partager      Pour transmettre l'outil sans votre historique,
+                        vos journaux et vos sauvegardes.
+
+OPML est un format de liste d'abonnements compatible avec d'autres lecteurs
+de flux. Il ne contient pas vos articles, favoris ou états de lecture.
+
+Pour partager VeilleCyber, utilisez le paquet de distribution ou la fonction
+« Exporter une copie à partager ». Ne joignez pas vos dossiers personnels
+data/, backups/ et logs/.
+
+---------------------------------------------------------------------------
+  05 / QUITTER CORRECTEMENT
+---------------------------------------------------------------------------
+
+Utilisez le bouton « Quitter » dans VeilleCyber.
+
+En mode application, fermer la fenêtre arrête également la collecte.
+En mode navigateur, fermer seulement l'onglet laisse la collecte active :
+utilisez « Quitter » et attendez la confirmation d'arrêt avant de déplacer
+le dossier ou de retirer votre support.
+
+Si vous avez fermé l'onglet, relancez VeilleCyber-Web.exe pour retrouver
+l'interface et arrêter l'outil depuis son bouton « Quitter ».
+
+===========================================================================
+                              UN PROJET PHOENIX
+===========================================================================
+
+  Créateur   PhOeNiX
+  Site       S3curity.info
+             https://s3curity.info
+  YouTube    PhOeNiX v8.3
+             https://www.youtube.com/@phoenixv8.3
+
+  © 2026 PhOeNiX. Tous droits réservés.
+
+  Documentation et contrôles : dossier docs/
+  Composants tiers et licences : NOTICE.txt et dossier licenses/
+
+===========================================================================

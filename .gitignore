@@ -1,0 +1,15 @@
+# Ce dépôt contient la présentation ; les applications sont jointes aux Releases.
+*.zip
+*.exe
+*.app/
+_internal/
+data/
+backups/
+logs/
+__Sources/
+*code-source*
+*portage-source*
+.env
+session.json
+.DS_Store
+Thumbs.db
