@@ -1,10 +1,19 @@
 <p align="center">
-  <img src="assets/veillecyber.png" alt="Logo VeilleCyber" width="150">
+  <img src="assets/veillecyber.png" alt="Logo VeilleCyber - S3curity.info" width="150">
 </p>
 
 <h1 align="center">VeilleCyber</h1>
+
 <p align="center"><strong>Le signal, sans le bruit</strong></p>
-<p align="center">Votre veille cyber et technologique, réunie au même endroit</p>
+
+<p align="center">Application portable de veille cybersécurité et technologique pour Windows</p>
+
+<p align="center">Développée par <a href="https://github.com/S3curity-info">PhOeNiX v8.3 (S3curity.info)</a></p>
+
+<p align="center">
+  <a href="https://github.com/S3curity-info/VeilleCyber/releases/latest"><img src="https://img.shields.io/badge/Télécharger-VeilleCyber-0078D4?style=for-the-badge&logo=windows&logoColor=white" alt="Télécharger VeilleCyber pour Windows"></a>
+  <a href="https://s3curity.info/wp/reprends-le-controle-de-ta-veille/"><img src="https://img.shields.io/badge/Site_officiel-S3curity.info-E50914?style=for-the-badge" alt="Présentation officielle de VeilleCyber"></a>
+</p>
 
 VeilleCyber est un outil de veille portable qui rassemble les publications de vos sources dans un tableau de bord personnalisable : actualité cyber, alertes officielles, CVE, recherche technique, systèmes et réseaux, tech et IA.
 
